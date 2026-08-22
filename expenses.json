@@ -1,0 +1,26 @@
+[
+    {
+        "amount": 50.0,
+        "category": "Food",
+        "date": "2026-07",
+        "type": "Expense"
+    },
+    {
+        "amount": 500.0,
+        "category": "Salary",
+        "date": "2026-07",
+        "type": "Expense"
+    },
+    {
+        "amount": 10.0,
+        "category": "Other",
+        "date": "2026-08",
+        "type": "Expense"
+    },
+    {
+        "amount": 100.0,
+        "category": "Other",
+        "date": "2026-09",
+        "type": "Expense"
+    }
+]
